@@ -20,6 +20,16 @@ A modern weather web app built using **HTML, CSS, and JavaScript**.
 1. Clone the repo
 2. Open `index.html` in browser
 
+# Project Structure
+   weather-app/
+│── index.html
+
+│── style.css
+
+│── script.js
+
+│── README.md
+
 ## 🌍 API Used
 - OpenWeatherMap API
 
