@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Async Weather Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>⛅ Async Weather Tracker</h1>
+    </header>
+
+    <main class="container">
+      <div class="top-row">
+        <!-- SEARCH -->
+        <section class="card">
+          <h3>Search City</h3>
+
+          <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city..." />
+            <button id="searchBtn">Search</button>
+            <button id="geoBtn">📍</button>
+          </div>
+
+          <div class="history-header">
+            <h4>Recent Searches</h4>
+            <button id="clearHistory">Clear</button>
+          </div>
+
+          <div id="historyList" class="history-chips"></div>
+        </section>
+
+        <!-- WEATHER -->
+        <section class="card">
+          <h3>Weather</h3>
+          <div id="weatherResult">
+            <p>Ready to fetch...</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- LOG -->
+      <section class="card console-section">
+        <h3>Event Loop Logs</h3>
+        <div id="eventLog"></div>
+      </section>
+    </main>
+    <header>
+      <h1>⛅ Async Weather Tracker</h1>
+      <button id="themeToggle" class="toggle-btn">🌙</button>
+    </header>
+
+    <script src="script.js"></script>
+  </body>
+</html>
