@@ -22,6 +22,7 @@ A modern weather web app built using **HTML, CSS, and JavaScript**.
 
 # Project Structure
    weather-app/
+   
 │── index.html
 
 │── style.css
